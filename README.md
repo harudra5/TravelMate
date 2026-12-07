@@ -66,6 +66,11 @@ TravelMate uses a LangGraph-based agentic workflow to coordinate travel-planning
 
 Developed as an Agentic AI project to explore LangGraph workflows, MCP integration, LLM-powered interactions, and real-world API connectivity.
 
+<img width="417" height="261" alt="image" src="https://github.com/user-attachments/assets/339b3eb7-6a0e-4ead-932d-deac0116b7a4" />
+<img width="332" height="218" alt="image" src="https://github.com/user-attachments/assets/9c42290f-55c6-425b-aea1-46ae1e05878a" />
+<img width="325" height="259" alt="image" src="https://github.com/user-attachments/assets/4654ea77-bbc5-4f4a-91f7-528a45726d20" />
+
+
 ## Author
 
 Harish Alakuntla
