@@ -1,0 +1,11 @@
+langchain
+langgraph
+langchain-core
+python-dotenv
+mcp<2
+requests
+langchain-groq
+streamlit
+airportsdata
+fastapi
+uvicorn
